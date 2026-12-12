@@ -1,2 +1,3 @@
-# Sideral
-Actividad grupal de Git y GitHub
+# Sideral - Actividad de Git
+
+s
