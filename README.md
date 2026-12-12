@@ -1,6 +1,6 @@
 # Sideral - Proyecto grupal
 
-Actividad grupal de Git y GitHub.
+Actividad de Git y GitHub en equipo.
 
 ## Integrantes
 - yendryyared
